@@ -1,0 +1,1 @@
+To contact with us using slack in relation with Google Summer of Code 2020 you should write us a mail to openvidu@gmail.com
