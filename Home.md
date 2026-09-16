@@ -1,1 +1,1 @@
-Visit [OpenVidu Docs](https://docs.openvidu.io)
+Visit [OpenVidu Docs](https://openvidu.io)
